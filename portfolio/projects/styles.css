@@ -1,0 +1,43 @@
+h1 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+h2 {
+    position: absolute;
+    justify-self: center;
+    font-size: 2rem;
+    bottom: 350px;
+}
+
+.projects, .adventure-game, .rps-project {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.adventure-game, .rps-project {
+    border: 2px solid;
+    margin: 50px;
+    padding: 10px;
+
+    a:link {
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    p, li {
+        margin: 0 50px;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+}
+
+#monster-img, #rock-img {
+    height: 150px;
+    width: 150px;
+}
